@@ -25,7 +25,7 @@ def push(stack: List, t: Token):
 
     stack.append(t)
 
-def parse(inp: str) -> float:
+def calc(inp: str) -> float:
     stack = []
     while len(inp) != 0:
         inp = inp.lstrip()
