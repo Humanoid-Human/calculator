@@ -54,6 +54,7 @@ def read_token(inp: str) -> (int, Token):
 
             if (decimal > 0):
                 val += float(c) * (10 ** (-decimal))
+                decimal += 1
             else:
                 val = 10 * val + float(c)
 
